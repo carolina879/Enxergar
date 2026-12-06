@@ -1,0 +1,8 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+ultralytics>=8.3
+pillow>=10.0
+numpy>=1.26
+easyocr>=1.7
+faster-whisper>=1.0
+python-multipart>=0.0.9

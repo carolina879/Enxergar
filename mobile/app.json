@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Enxergar",
+    "slug": "enxergar-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O app usa a câmera para descrever o ambiente ao seu redor."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O app usa sua localização para avisar o que existe à frente."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "O app usa o movimento do celular para contar seus passos dentro de casa e montar o mapa do ambiente."
+        }
+      ],
+      "expo-asset"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.exemplo.enxergar"
+    },
+    "android": {
+      "package": "com.exemplo.enxergar",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    }
+  }
+}

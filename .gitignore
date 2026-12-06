@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Segredos
+.env
+
+# Modelos pesados (o ultralytics baixa os yolov8 sozinho)
+*.pt
